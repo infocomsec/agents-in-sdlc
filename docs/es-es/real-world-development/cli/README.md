@@ -1,6 +1,7 @@
 ---
 slug: es-es/real-world-development/cli
 title: "GitHub Copilot CLI"
+description: "Crea, verifica y entrega dos cambios de Tailspin Toys mientras aprendes los modos de Copilot CLI, las personalizaciones, las herramientas MCP y la automatización de solicitudes de incorporación de cambios."
 authors:
   - geektrainer
 lastUpdated: 2026-06-30
@@ -8,7 +9,17 @@ lastUpdated: 2026-06-30
 
 **[GitHub Copilot CLI](https://docs.github.com/copilot/concepts/agents/about-copilot-cli)** incorpora GitHub Copilot a tu terminal como asistente de programación con agentes. Explora bases de código, genera código, ejecuta comandos y se conecta a herramientas externas, todo desde la línea de comandos, para que puedas mantener el flujo sin cambiar a un editor gráfico.
 
-A lo largo de estos ejercicios instalarás y autenticarás Copilot CLI, y después le darás contexto del proyecto con instrucciones personalizadas antes de usar el modo de planificación para generar una funcionalidad de forma deliberada. Conectarás el servidor MCP de Playwright para probar esa funcionalidad en un navegador real y, a continuación, ampliarás Copilot con habilidades de agente reutilizables y agentes personalizados. Por último, explorarás los comandos de barra para gestionar el contexto, los modelos y el uso compartido, y terminarás con un repaso de lo que has creado. También puedes seguir una [serie opcional de tres módulos con GitHub Copilot CLI y Foundry][foundry] para preparar un modelo, crear y desplegar un agente hospedado e integrarlo en el sitio.
+El taller sigue un flujo continuo con Tailspin Toys:
+
+1. Prepara el proyecto en GitHub Codespaces e instala Copilot CLI.
+2. Realiza un cambio pequeño con las valoraciones con estrellas y combina la primera solicitud.
+3. Planifica el filtrado, lo implementa en modo Piloto automático y revísalo en modo interactivo.
+4. Actualiza las instrucciones del repositorio y aplícalas al filtrado.
+5. Personaliza la habilidad `quality-checks` y ejecútala.
+6. Añade Playwright MCP y explora el filtrado en el navegador.
+7. Crea un agente personalizado de control de calidad.
+8. Revisa el cambio completo y utiliza Agent Merge.
+9. Explora los comandos de barra útiles.
 
 ## Ejercicios
 
@@ -16,13 +27,15 @@ A lo largo de estos ejercicios instalarás y autenticarás Copilot CLI, y despu�
 |----------|-------|-------------|
 | [0. Requisitos previos][ex0] | Configuración | Crea tu repositorio y tu codespace |
 | [1. Instalación de Copilot CLI][ex1] | Instalación | Instala y autentica Copilot CLI |
-| [2. Instrucciones personalizadas][ex2] | Contexto | Añade una instrucción y comprueba cómo la sigue Copilot CLI |
-| [3. Generación de código][ex3] | Generación de código | Usa el modo de planificación y genera funcionalidades |
-| [4. Pruebas con Playwright MCP][ex4] | Herramientas externas | Añade el servidor MCP de Playwright y prueba tu funcionalidad en un navegador |
-| [5. Habilidades de agente][ex5] | Habilidades | Mejora Copilot con habilidades especializadas |
-| [6. Agentes personalizados][ex6] | Agentes | Revisa y usa agentes personalizados |
-| [7. Comandos de barra][ex7] | Funciones de CLI | Explora el contexto, los modelos, el uso compartido y la delegación opcional al agente en la nube |
-| [9. Repaso][ex9] | Resumen | Repasa los conceptos clave y los próximos pasos |
+| [2. Añadir valoraciones con estrellas][ex2] | Primer cambio | Muestra las valoraciones existentes y combina la primera solicitud |
+| [3. Modos de agente][ex3] | Modos de agente | Planifica, implementa y revisa el filtrado |
+| [4. Instrucciones personalizadas][ex4] | Contexto | Añade y aplica instrucciones al filtrado |
+| [5. Habilidad quality-checks][ex5] | Comprobaciones | Personaliza y ejecuta las comprobaciones |
+| [6. Playwright MCP][ex6] | Herramientas externas | Añade Playwright MCP y prueba el filtrado |
+| [7. Agente de control de calidad][ex7] | Agentes | Revisa requisitos, cobertura y evidencia |
+| [8. Solicitud de incorporación de cambios][ex8] | Integración | Revisa y combina el cambio completo |
+| [9. Herramientas avanzadas de CLI][ex9] | Funciones de CLI | Gestiona contexto, modelos y sesiones |
+| [10. Repaso][ex10] | Resumen | Recapitula los conceptos y los próximos pasos |
 | [Opcional: incorpora Foundry][foundry] | Agentes hospedados | Prepara un modelo, crea y despliega el concierge y conéctalo al sitio web en tres módulos |
 
 ## Requisitos previos
@@ -47,11 +60,13 @@ Antes de asistir a este taller, asegúrate de tener:
 
 [ex0]: 0-prerequisites/
 [ex1]: 1-install-copilot-cli/
-[ex2]: 2-custom-instructions/
-[ex3]: 3-generating-code/
-[ex4]: 4-mcp/
+[ex2]: 2-add-star-rating/
+[ex3]: 3-agent-modes/
+[ex4]: 4-custom-instructions/
 [ex5]: 5-agent-skills/
-[ex6]: 6-custom-agents/
-[ex7]: 7-slash-commands/
+[ex6]: 6-mcp-playwright/
+[ex7]: 7-qa-agent/
+[ex8]: 8-create-pull-request/
 [foundry]: 8-foundry-agent/
-[ex9]: 9-review/
+[ex9]: 9-cli-power-tools/
+[ex10]: 10-review/
